@@ -1,0 +1,27 @@
+# ── 真实记忆与运行时状态：永远不要提交 ──────────────────────────────
+**/state/
+**/mind_graph.json
+**/diary-receipt.json
+**/consolidate-*.log
+**/data/diaries.jsonl
+**/data/weekly/*
+
+# ── 备份与本地临时文件 ───────────────────────────────────────────────
+*.bak
+*.bak-*
+*.backup
+backup/
+*.log
+*.tmp
+
+# ── Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ── 编辑器 / 系统 ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
